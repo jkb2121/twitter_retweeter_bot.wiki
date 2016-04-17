@@ -8,7 +8,7 @@ Basically, we're reading the live twitter stream for a specific hashtag, then ha
 
 ### Setup ###
 Your mileage may vary, and there are probably better ways to do this, but this is what I did:
-* apt-get install python
+* apt-get install python python-pip
 * apt-get install python-twitter
 * apt-get install python-tweepy
 
